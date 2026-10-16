@@ -29,11 +29,15 @@ export default function Work() {
           {FEATURED_WORK.map((p, i) => {
             return (
               <Reveal key={p.name} delay={i * 0.08}>
-                <article className="group flex h-full flex-col overflow-hidden rounded-2xl border-2 border-ink bg-card shadow-hard transition-all duration-300 hover:-translate-x-1 hover:-translate-y-1 hover:shadow-hard-lg sm:rounded-3xl">
+                <article className="group flex h-full min-w-0 flex-col overflow-hidden rounded-2xl border-2 border-ink bg-card shadow-hard transition-all duration-300 hover:-translate-x-1 hover:-translate-y-1 hover:shadow-hard-lg sm:rounded-3xl">
                   {/* mac title bar */}
                   <div className="flex items-center gap-2.5 border-b-2 border-ink bg-cream px-3.5 py-2.5 sm:gap-3 sm:px-4">
-                    <MacDots />
-                    <span className="truncate font-mono text-[10.5px] text-taupe sm:text-[11px]">{p.windowTitle}</span>
+                    <span className="shrink-0">
+                      <MacDots />
+                    </span>
+                    <span className="min-w-0 flex-1 truncate font-mono text-[10.5px] text-taupe sm:text-[11px]">
+                      {p.windowTitle}
+                    </span>
                     <span className="display ml-auto shrink-0 text-[10px] font-bold text-taupe">{p.year}</span>
                   </div>
 
