@@ -23,7 +23,7 @@ export function Reveal({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once, margin: "-70px" }}
       transition={{ duration: 0.8, delay, ease: EASE }}
-      className={className}
+      className={`min-w-0 ${className}`}
     >
       {children}
     </motion.div>
