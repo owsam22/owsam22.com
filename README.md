@@ -1,68 +1,52 @@
-# Samarpan Web Solutions — owsam22.com
+# Samarpan Web Solutions
 
-Marketing / services site for **Samarpan Web Solutions**. Pure frontend — React + TypeScript + Vite + Tailwind CSS v4. No backend, no database, no env variables.
+**Fast websites. Useful software. More demand.**
 
-## Quick start
+[owsam22.com](https://owsam22.com) is the official website of Samarpan Web Solutions, a modern web and digital services studio founded and led by [Samarpan Jayswal](https://portfolio.owsam22.com).
 
-```bash
-npm install
-npm run dev      # local dev server
-npm run build    # outputs dist/ — deploy anywhere (shared hosting, Netlify, Cloudflare, GitHub Pages)
-npm run preview  # preview the production build locally
-```
+We help businesses turn their online presence into a practical growth asset through thoughtful design, reliable development and direct, accountable communication.
 
-## ✏️ Updating content (the only file you need)
+## What we do
 
-Everything — prices, services, projects, FAQ, socials, messages — lives in one file:
+### Business Websites
+We create fast, mobile-first websites that establish trust and guide visitors toward a clear action. This includes landing pages, company websites, portfolio sites and conversion-focused pages.
 
-```
-src/config/site.ts
-```
+### Web Apps and Automation Tools
+We build custom tools that replace repetitive work and disconnected spreadsheets. Depending on the project, this can include client portals, dashboards, booking systems, role-based access, WhatsApp workflows and real-time data.
 
-Open it, edit the text, rebuild, redeploy. Every editable block is commented.
+### Automations and AI Tools
+We connect websites and business systems to automate repetitive processes, including WhatsApp enquiries, lead follow-ups, reports, form workflows and Google Sheets or CRM integrations.
 
-### ⚠️ First thing to change
+### Google Ads Management
+We plan, launch and improve Google Ads campaigns for businesses that want to reach high-intent customers. Services include campaign structure, keyword and negative-keyword management, conversion tracking, ongoing optimisation and transparent performance reporting.
 
-```ts
-// src/config/site.ts
-whatsappNumber: "919999999999"  // ← replace with YOUR number, digits only, country code first (no +, no spaces)
-```
+### Fixes, Speed and Rescue
+We diagnose and improve existing websites without unnecessary rebuilding. Services include Core Web Vitals, responsive fixes, broken features, design updates and practical technical support.
 
-Every "WhatsApp" button on the site automatically uses this number with a pre-typed message. Update it in one place, it updates everywhere.
+## How we work
 
-### Adding a project
+1. **Understand the business goal** - We start with what the customer needs and what the website or system should achieve.
+2. **Define the scope** - Requirements, deliverables, timeline and a fixed quote are agreed before development begins.
+3. **Build and review** - Work is shared through a live preview and refined through direct feedback.
+4. **Launch and support** - Deployment is handled end to end, with post-launch support and optional ongoing care.
 
-In `src/config/site.ts`, add an entry to `FEATURED_WORK` (big cards with mini UI previews) or `MORE_WORK` (small links strip). Set `live: ""` to hide the demo button.
+You communicate directly with the person designing and building the solution. There are no account-manager layers or agency handoffs.
 
-### Hiding a social link
+## Selected work
 
-Set its `url` to `""` in the `SOCIALS` array — the icon disappears everywhere automatically.
+- [Sukoon Safari](https://www.rajajijunglesafaribooking.com/) - A mobile-first safari booking website with packages, park details and WhatsApp enquiries.
+- [Accrue](https://github.com/owsam22/Accrue-web) - A personal finance web app for accounts, bills, budgets and cross-device data.
+- [QuickChat](https://github.com/owsam22/quick-chat) - A real-time, QR-enabled chat application.
+- [Portfolio](https://portfolio.owsam22.com) - Selected projects, experience and technical work by Samarpan Jayswal.
 
-## Project structure
+## Start a project
 
-```
-src/
-├── config/site.ts          ✏️ ALL site content lives here
-├── index.css               design tokens (colors, fonts, textures, keyframes)
-├── App.tsx                 page assembly
-└── components/
-    ├── Nav.tsx             sticky header + mobile menu
-    ├── Hero.tsx            headline, stats, CTAs
-    ├── BriefBuilder.tsx    interactive WhatsApp chat widget (drafts the client's message)
-    ├── Marquee.tsx         scrolling tickers
-    ├── Services.tsx        what you sell
-    ├── Work.tsx            mac-window project cards with CSS-only mockups
-    ├── Process.tsx         4-step timeline
-    ├── WhyMe.tsx           reasons + identity card + socials
-    ├── Pricing.tsx         plans with per-plan WhatsApp deep links
-    ├── FAQ.tsx             accordion
-    ├── Contact.tsx         big CTA panel with rotating badge
-    ├── Footer.tsx
-    ├── WhatsAppFloat.tsx   floating chat button
-    ├── icons.tsx           WhatsApp / social SVGs + hand-drawn arrow
-    └── ui.tsx              reveal animations, section headings, counters
-```
+- **Website:** [owsam22.com](https://owsam22.com)
+- **Email:** [samarpan@owsam22.com](mailto:samarpan@owsam22.com)
+- **WhatsApp:** [Start a conversation](https://wa.me/916203771648)
+- **LinkedIn:** [linkedin.com/in/owsam22](https://linkedin.com/in/owsam22)
+- **GitHub:** [github.com/owsam22](https://github.com/owsam22)
 
-## Design system
+## Privacy and ownership
 
-Matches [portfolio.owsam22.com](https://portfolio.owsam22.com): warm paper `#f1eee6`, ink `#16140e`, accent `#ff4a1c`, WhatsApp green `#25d366`. Fonts: Space Grotesk (headings), Inter (body), Instrument Serif (italic accents), Caveat (handwritten notes).
+Clients retain ownership of the final deliverables and connected accounts established in their name. Recommendations and implementation decisions are based on the project requirements, rather than unnecessary upsells.
