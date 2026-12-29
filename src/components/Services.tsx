@@ -1,4 +1,4 @@
-import { ArrowUpRight, Bot, Check, Globe, LayoutDashboard, Wrench } from "lucide-react";
+import { ArrowUpRight, Bot, Check, Globe, LayoutDashboard, Megaphone, Wrench } from "lucide-react";
 import { SERVICES, waLink, type Service } from "../config/site";
 import { WhatsAppIcon } from "./icons";
 import { Reveal, SectionHead } from "./ui";
@@ -8,6 +8,7 @@ const ICONS: Record<Service["icon"], typeof Globe> = {
   layout: LayoutDashboard,
   bot: Bot,
   wrench: Wrench,
+  ads: Megaphone,
 };
 
 export default function Services() {
@@ -18,7 +19,7 @@ export default function Services() {
         eyebrow="What I do"
         title="Everything your business needs"
         italic="online."
-        sub="Three ways to grow, one way to fix what's already there. Every engagement starts with a free WhatsApp chat and ends with something that ships."
+        sub="Build your presence, improve your customer experience and bring in more demand. Every engagement starts with a focused conversation and ends with clear, measurable work."
       />
 
       <div className="mt-12 grid gap-6 md:grid-cols-2 lg:mt-20">

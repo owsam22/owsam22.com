@@ -10,6 +10,10 @@ const __dirname = path.dirname(__filename);
 
 // https://vite.dev/config/
 export default defineConfig({
+  server: {
+  host: true,
+},
+
   plugins: [react(), tailwindcss(), viteSingleFile()],
   resolve: {
     alias: {

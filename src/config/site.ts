@@ -81,6 +81,7 @@ export const MARQUEE_SERVICES = [
   "Dashboards",
   "Automations",
   "AI Tools",
+  "Google Ads",
   "WhatsApp Bots",
   "SEO & Speed",
 ];
@@ -97,7 +98,7 @@ export const MARQUEE_VALUES = [
 /* ---------------------------- SERVICES ------------------------------ */
 
 export type Service = {
-  icon: "globe" | "layout" | "bot" | "wrench";
+  icon: "globe" | "layout" | "bot" | "wrench" | "ads";
   title: string;
   tagline: string;
   idealFor: string;
@@ -128,40 +129,39 @@ export const SERVICES: Service[] = [
     imageAlt: "Business website on a laptop screen",
   },
   {
-    icon: "layout",
-    title: "Web Apps & Dashboards",
-    tagline: "The internal tool you keep wishing existed.",
-    idealFor: "teams drowning in spreadsheets and manual work",
+    icon: "ads",
+    title: "Google Ads Management",
+    tagline: "Turn search intent into calls, leads and sales.",
+    idealFor: "local businesses and growing brands ready to advertise",
     points: [
-      "Admin panels, client portals, booking & tracking systems",
-      "Logins, roles and permissions that keep data safe",
-      "Real-time updates — no refresh, no waiting",
-      "Built with React + TypeScript so it scales as you grow",
+      "Campaign structure planned around your customers and locations",
+      "Search ads, keyword strategy and negative-keyword management",
+      "Conversion tracking for calls, form submissions and bookings",
+      "Clear reporting, ongoing optimisation and budget control",
     ],
     priceHint: "custom quote",
     waMessage:
-      "Hi Samarpan! I want to discuss a web app / dashboard for my business. Here's roughly what I need:",
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
-    imageAlt: "Analytics dashboard on a computer screen",
+      "Hi Samarpan! I'm interested in Google Ads management for my business. My main goal is:",
+    image: "/images/services/google-ads.svg",
+    imageAlt: "Google Ads campaign performance and online advertising dashboard",
   },
   {
-    icon: "bot",
-    title: "Automations & AI Tools",
-    tagline: "Put the boring, repetitive work on autopilot.",
-    idealFor: "anyone losing hours to copy-paste, follow-ups & reports",
+    icon: "layout",
+    title: "Web Apps & Automation Tools",
+    tagline: "Build the internal tools your business keeps needing.",
+    idealFor: "teams using spreadsheets or losing time to repetitive work",
     points: [
+      "Dashboards, admin panels, client portals and tracking systems",
+      "Logins, roles and permissions that keep data safe",
       "WhatsApp auto-replies, lead capture & follow-up sequences",
       "Google Sheets / email / CRM integrations that talk to each other",
-      "AI features — chatbots, summarizers, smart search for your data",
-      "Scheduled reports delivered to your inbox or WhatsApp",
     ],
     priceHint: "from ₹9,999",
     waMessage:
-      "Hi Samarpan! I'm interested in automating parts of my business. The most time-consuming thing I do is:",
+      "Hi Samarpan! I want to discuss a web app or automation tool for my business. Here's roughly what I need:",
     image:
-      "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80",
-    imageAlt: "AI workflow and automation interface",
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Custom web application and analytics dashboard",
   },
   {
     icon: "wrench",
@@ -174,7 +174,7 @@ export const SERVICES: Service[] = [
       "Bug fixes, broken forms, mobile layout repairs",
       "Honest audit first: I'll tell you what to fix and what to skip",
     ],
-    priceHint: "from ₹2,999",
+    priceHint: "from ₹3,999",
     waMessage:
       "Hi Samarpan! My current website needs fixing / a refresh. Here's the link:",
     image:
@@ -491,7 +491,7 @@ export const BRIEF = {
   botHello: "Hi! Samarpan here. Tell me what you're planning — pick from below and I'll draft the WhatsApp message for you.",
   botAfterPick: "Nice. Anything else? You can pick more than one.",
   botDone: "Got it. Your message is ready — hit send and I'll personally reply within 24 hours.",
-  needOptions: ["A business website", "A web app / tool", "Automation for my work", "Fixing my current site"],
+  needOptions: ["A business website", "A web app / tool", "Automation for my work", "Google Ads management", "Fixing my current site"],
   budgetOptions: ["Under ₹6k", "₹6k – ₹15k", "₹15k+", "Not sure yet"],
   sendLabel: "Send on WhatsApp",
 };
